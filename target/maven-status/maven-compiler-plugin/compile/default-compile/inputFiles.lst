@@ -1,4 +1,7 @@
-D:\SPRING-BOOT_JAVA\src\main\java\org\example\Alien.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\model\Laptop.java
 D:\SPRING-BOOT_JAVA\src\main\java\org\example\App.java
-D:\SPRING-BOOT_JAVA\src\main\java\org\example\Computer.java
-D:\SPRING-BOOT_JAVA\src\main\java\org\example\Laptop.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\service\LaptopService.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\model\Alien.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\Repository\LaptopRepository.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\model\Computer.java
+D:\SPRING-BOOT_JAVA\src\main\java\org\example\model\Desktop.java

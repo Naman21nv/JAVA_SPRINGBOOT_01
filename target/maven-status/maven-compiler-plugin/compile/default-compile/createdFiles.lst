@@ -1,4 +1,2 @@
-org\example\Alien.class
+org\example\Repository\LaptopRepository.class
 org\example\App.class
-org\example\Laptop.class
-org\example\Computer.class
